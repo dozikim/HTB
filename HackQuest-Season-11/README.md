@@ -45,3 +45,6 @@ Each folder is a self-contained writeup: flag, step-by-step approach, root cause
 ## Notes
 
 Transcribed from the submitted Round 1 report. Click Bait appeared twice in the report and is published once; the report's Table 11 mislabels Built Different as "Secret Kickoff" — corrected here. Where the source text was truncated, only the step following directly from the data shown was completed, and it is flagged in that writeup.
+
+
+<!-- quick badge check -->
